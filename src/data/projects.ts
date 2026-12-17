@@ -23,6 +23,17 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/TomasCanevaro/go-chat",
   },
   {
+    id: "reddit-clone",
+    title: "Reddit Clone",
+    description:
+      "A full-stack web application that replicates the core features of Reddit, including user authentication, post creation, and commenting.",
+    longDescription:
+      "A comprehensive web application that mimics the functionality of Reddit. It allows users to create accounts, post content, comment on posts, and interact with other users. The backend is built with Flask, while the frontend utilizes React for a dynamic user experience.",
+    technologies: ["Java", "Spring Boot", "React", "PostgreSQL", "Docker"],
+    image: "",
+    githubUrl: "https://github.com/TomasCanevaro/reddit-clone",
+  },
+  {
     id: "policy-recommendation",
     title: "Public Policy Recommendation System",
     description:
